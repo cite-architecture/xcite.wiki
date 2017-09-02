@@ -8,7 +8,9 @@ For two CTS URNs, `u1` and `u2`:
 1. `u1.passageComponent` *contains* `u2.passageComponent` IFF every element of `u2.passageComponent` has the same value as the corresponding  element of `u1.passageComponent`.
 2. `u1.workComponent` *contains* `u2.workComponent` IFF every element of `u2.workComponent` has the same value as the corresponding  element of `u1.workComponent`.
 3.  `u1 > u2` IFF `u1.passageComponent` *contains* `u2.passageComponent` AND `u1.workComponent` *contains* `u2.workComponent`.
-
+4.  `u1 >= u2` if `u1.passageComponent` *contains* `u2.passageComponent` AND `u1.workComponent` *contains* `u2.workComponent` OR `u1` == `u2`
+3.  `u1 < u2` IFF `u2.passageComponent` *contains* `u1.passageComponent` AND `u2.workComponent` *contains* `u1.workComponent`.
+4.  `u1 <= u2` if `u2.passageComponent` *contains* `u1.passageComponent` AND `u2.workComponent` *contains* `u1.workComponent` OR `u1` == `u2`
 
 
 ## Similarity (the `~~` function)
