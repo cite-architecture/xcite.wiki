@@ -31,11 +31,11 @@ Note that the similarity operation is commutative:  `(u1 ~~ u2) == (u2 ~~ u1)`.
 
 
 
-## Non-similarity (or non-containment) (`><`)
+## Exclusion (non-similarity, or non-containment) (`><`)
 
-The non-containment boolean function `><` is the complement of the two containment functions:  it is true when both `>` and `<` are false.
+The exclusion boolean function `><` is the complement of the two containment functions:  it is true when both `>` and `<` are false.
 
-The non-containment function is true when:
+The exclusion function is true when:
 
 1.  at least one corresponding element of `u1.passageComponent` and `u2.passageComponent` has different values for `u1` and `u2` OR
 2.  at least one corresponding element of `u1.workComponent` and `u2.workComponent` has different values for `u1` and `u2`
