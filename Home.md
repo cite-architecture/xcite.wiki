@@ -1,1 +1,1 @@
-- [Algebra of CtsUrn relations](CtsUrn-Algebra)
+Documentation for the `xcite` library is available at <https://cite-architecture.github.io/xcite/>.
